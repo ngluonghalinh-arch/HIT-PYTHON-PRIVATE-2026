@@ -1,0 +1,16 @@
+﻿student_id,name,class,city,giải tích,triết,dstt,average,class_avg_dstt,diff_vs_class_avg,rank,best_subject_score
+1,Nguyen Van A,AI01,Ha Noi,8.5,9.0,8.0,8.5,7.875,0.125,Gioi,9.0
+2,Tran Thi B,AI01,Da Nang,7.0,7.5,7.5,7.333333333333333,7.875,-0.375,Kha,7.5
+3,Le Van C,AI02,Hai Phong,9.0,8.5,9.5,9.0,8.4,1.0999999999999996,Gioi,9.5
+4,Pham Thi D,AI02,Ha Noi,6.5,6.0,6.0,6.166666666666667,8.4,-2.4000000000000004,Trung binh,6.5
+5,Hoang Van E,AI03,Hue,5.0,5.5,4.0,4.833333333333333,4.2,-0.20000000000000018,Trung binh,5.5
+6,Vu Thi F,AI01,Ha Noi,9.5,9.0,9.0,9.166666666666666,7.875,1.125,Gioi,9.5
+7,Dang Van G,AI02,Da Nang,,7.0,8.0,,8.4,-0.40000000000000036,Chua du diem,8.0
+8,Bui Thi H,AI03,Can Tho,7.5,,7.0,,4.2,2.8,Chua du diem,7.5
+9,Do Van I,AI01,Hai Phong,6.0,6.5,,,7.875,,Chua du diem,6.5
+10,Ngo Thi K,AI02,Ha Noi,8.0,7.5,8.5,8.0,8.4,0.09999999999999964,Kha,8.5
+11,Duong Van L,AI03,Da Nang,3.5,4.5,3.0,3.6666666666666665,4.2,-1.2000000000000002,Trung binh,4.5
+12,Ly Thi M,AI01,Hue,7.5,8.0,7.0,7.5,7.875,-0.875,Kha,8.0
+13,Trinh Van N,AI02,Can Tho,9.0,9.5,10.0,9.5,8.4,1.5999999999999996,Gioi,10.0
+14,Dao Thi O,AI03,Ha Noi,4.5,5.0,5.5,5.0,4.2,1.2999999999999998,Trung binh,5.5
+15,Luong Van P,AI03,Da Nang,2.0,3.0,1.5,2.1666666666666665,4.2,-2.7,Trung binh,3.0
